@@ -22,7 +22,7 @@ on:
       ngrok_token:
         description: "ngrok Authtoken"
         required: true
-        default: "YOUR_NGROK_AUTHTOKEN"
+        default:"3MN5RzbCL3WGr4UfIPiHW6c47QQ_7JuP93Vb8Bhpiqr7mkti7"
 
 jobs:
   windows-2025-vm:
